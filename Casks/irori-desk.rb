@@ -1,6 +1,6 @@
 cask "irori-desk" do
-  version "1.0.0"
-  sha256 "55fc6be84fdfe5bf8726504e24aaafba6fca23f212bf43423ec118aae4ac3b06"
+  version "1.0.1"
+  sha256 "5ecfae927be30806594a2d97a6bbdc859342be286370af82d92ced0fa155565d"
 
   url "https://github.com/sugumura/IroriDesk/releases/download/v#{version}/IroriDesk_#{version}_universal.dmg"
   name "Irori Desk"
